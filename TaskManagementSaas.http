@@ -1,0 +1,6 @@
+@TaskManagementSaas_HostAddress = http://localhost:5079
+
+GET {{TaskManagementSaas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

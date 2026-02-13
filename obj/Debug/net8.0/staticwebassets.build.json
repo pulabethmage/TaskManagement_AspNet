@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "KaI5qsqd9hGn+9bnBpuOry6rQ3oxJj124LXkw6oS+GY=",
+  "Source": "TaskManagementSaas",
+  "BasePath": "_content/TaskManagementSaas",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

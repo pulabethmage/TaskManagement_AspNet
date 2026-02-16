@@ -18,6 +18,8 @@ namespace TaskManagementSaas.API.Data
         // ✅ OnModelCreating must be inside the class
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            base.OnModelCreating(modelBuilder);
+
             modelBuilder.Entity<Project>()
                 .HasOne(p => p.Creator)
                 .WithMany()
@@ -29,6 +31,20 @@ namespace TaskManagementSaas.API.Data
                 .WithMany(u => u.AssignedTasks)
                 .HasForeignKey(t => t.AssignedTo)
                 .OnDelete(DeleteBehavior.Restrict);
+
+            modelBuilder.Entity<User>()
+                .HasOne(u => u.Role)
+                .WithMany(r => r.Users)
+                .HasForeignKey(u => u.RoleId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            modelBuilder.Entity<TaskItem>()
+                .Property(t => t.Status)
+                .HasConversion<string>();
+
+            modelBuilder.Entity<TaskItem>()
+                .Property(t => t.Priority)
+                .HasConversion<string>();
         }
     }
 }

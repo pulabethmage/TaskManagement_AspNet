@@ -240,7 +240,7 @@ namespace TaskManagementSaas.Migrations
                     b.HasOne("TaskManagement.API.Models.Role", "Role")
                         .WithMany("Users")
                         .HasForeignKey("RoleId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Role");

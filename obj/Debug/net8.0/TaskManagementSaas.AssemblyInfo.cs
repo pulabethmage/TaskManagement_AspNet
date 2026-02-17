@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskManagementSaas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bb0d44018a2395199775a723a9c5036c8438189d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a7ba59695a6bbd216838b5cd1a1fdfb762c73e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskManagementSaas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskManagementSaas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
